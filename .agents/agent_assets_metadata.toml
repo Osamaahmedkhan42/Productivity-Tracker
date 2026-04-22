@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "ph-a1EKWEz2mb830taLLu"
+uri = "file://artifacts/productivity/assets/images/icon.png"
+type = "image"
+title = "productivity app icon"
