@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "817b2c0a-bbd3-44f9-bc17-91be9d9ba7f9"
+      }
+    },
+    "android": {
+      "package": "com.osamax.workspace"
+    }
+  }
+}
