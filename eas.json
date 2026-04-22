@@ -13,9 +13,7 @@
       "android": {
         "buildType": "apk"
       },
-      "pnpm": {
-        "installCommand": "pnpm install --no-frozen-lockfile"
-      }
+      "pnpm": "pnpm install --no-frozen-lockfile"
     },
     "production": {
       "autoIncrement": true
